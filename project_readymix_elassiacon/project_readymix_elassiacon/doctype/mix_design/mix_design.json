@@ -1,0 +1,171 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "MD-{customer}-{mix_nesign_name}-{series}",
+ "creation": "2025-07-09 00:08:44.782684",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "mix_nesign_name",
+  "customer",
+  "concrete_grade",
+  "strength",
+  "slump",
+  "quantity",
+  "column_break_gibh",
+  "date",
+  "status",
+  "remark",
+  "mix_design_items_section",
+  "mix_design_items",
+  "section_break_vqnx",
+  "total_rate",
+  "column_break_kygv",
+  "margin",
+  "subtotal",
+  "material_sources_section",
+  "material_source",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "mix_nesign_name",
+   "fieldtype": "Data",
+   "label": "Mix Design Name"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer Name",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "concrete_grade",
+   "fieldtype": "Data",
+   "label": "Concrete Grade"
+  },
+  {
+   "fieldname": "slump",
+   "fieldtype": "Data",
+   "label": "Slump"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "column_break_gibh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nPrice Set\nQC Approved\nProduction Approved\nSubmitted"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "label": "Remark"
+  },
+  {
+   "fieldname": "mix_design_items_section",
+   "fieldtype": "Section Break",
+   "label": "Mix Design Items"
+  },
+  {
+   "fieldname": "material_sources_section",
+   "fieldtype": "Section Break",
+   "label": "Material Sources"
+  },
+  {
+   "fieldname": "material_source",
+   "fieldtype": "Table",
+   "label": "Material Source",
+   "options": "Mix Design Material Source"
+  },
+  {
+   "fieldname": "strength",
+   "fieldtype": "Float",
+   "label": "Strength"
+  },
+  {
+   "fieldname": "mix_design_items",
+   "fieldtype": "Table",
+   "label": "Items",
+   "options": "Mix Design Item"
+  },
+  {
+   "fieldname": "quantity",
+   "fieldtype": "Float",
+   "label": "Quantity"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Mix Design",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "total_rate",
+   "fieldtype": "Currency",
+   "label": "Total Mix Cost",
+   "permlevel": 2,
+   "read_only": 1
+  },
+  {
+   "fieldname": "margin",
+   "fieldtype": "Float",
+   "label": "Profit Margin Perc.",
+   "permlevel": 2
+  },
+  {
+   "fieldname": "subtotal",
+   "fieldtype": "Currency",
+   "label": "Selling Price After Margin",
+   "permlevel": 2,
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_vqnx",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_kygv",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-08-28 13:02:23.746728",
+ "modified_by": "Administrator",
+ "module": "project_readymix_elassiacon",
+ "name": "Mix Design",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

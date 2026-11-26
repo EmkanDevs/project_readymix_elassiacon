@@ -1,0 +1,229 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:TCYCLE-{YYYY}-{MM}-{DD}-{#####}",
+ "creation": "2025-08-18 15:27:42.578395",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "connections_tab",
+  "details_tab",
+  "section_break_2o1y",
+  "sales_order",
+  "customer",
+  "total_quantity",
+  "remaining_quantity",
+  "status",
+  "allow_shortage",
+  "structure_type",
+  "pump",
+  "qc_lab",
+  "column_break_eymn",
+  "cycle_name",
+  "site_name",
+  "address",
+  "delivery_date",
+  "confirmed_delivery_date",
+  "mix_type",
+  "section_break_opej",
+  "material_validation",
+  "item_tab",
+  "item_code",
+  "item_name",
+  "t_amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "connections_tab",
+   "fieldtype": "Tab Break",
+   "label": "Connections",
+   "show_dashboard": 1
+  },
+  {
+   "fieldname": "details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "section_break_2o1y",
+   "fieldtype": "Section Break",
+   "label": "Trip Cycle"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "sales_order",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Sales Order",
+   "options": "Sales Order",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Customer",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "total_quantity",
+   "fieldtype": "Data",
+   "label": "Total Loading",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "remaining_quantity",
+   "fieldtype": "Float",
+   "label": "Remaining Loading",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nIn Progress\nCompleted"
+  },
+  {
+   "default": "0",
+   "fieldname": "allow_shortage",
+   "fieldtype": "Check",
+   "label": "Allow Shortage"
+  },
+  {
+   "fieldname": "structure_type",
+   "fieldtype": "Link",
+   "label": "Structure Type",
+   "options": "Structure Type"
+  },
+  {
+   "fieldname": "pump",
+   "fieldtype": "Link",
+   "label": "Pump",
+   "options": "Pump"
+  },
+  {
+   "fieldname": "qc_lab",
+   "fieldtype": "Small Text",
+   "label": "QC Lab"
+  },
+  {
+   "fieldname": "column_break_eymn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cycle_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Cycle Name"
+  },
+  {
+   "fieldname": "site_name",
+   "fieldtype": "Data",
+   "label": "Site Name"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Site Address"
+  },
+  {
+   "fieldname": "delivery_date",
+   "fieldtype": "Datetime",
+   "in_standard_filter": 1,
+   "label": "Delivery Date"
+  },
+  {
+   "fieldname": "confirmed_delivery_date",
+   "fieldtype": "Datetime",
+   "label": "Confirmed Delivery Date"
+  },
+  {
+   "fieldname": "mix_type",
+   "fieldtype": "Select",
+   "label": "Concrete Mix Type",
+   "options": "\nICE\nWaterproof\nScreed\nOthers (customizable)"
+  },
+  {
+   "fieldname": "section_break_opej",
+   "fieldtype": "Section Break",
+   "label": "Material Validation Table "
+  },
+  {
+   "fieldname": "material_validation",
+   "fieldtype": "Table",
+   "label": "Material Validation",
+   "options": "Material Validation"
+  },
+  {
+   "fieldname": "item_tab",
+   "fieldtype": "Tab Break",
+   "label": "Item"
+  },
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "label": "Item Code",
+   "options": "Item"
+  },
+  {
+   "fieldname": "item_name",
+   "fieldtype": "Link",
+   "label": "Item Name",
+   "options": "Item"
+  },
+  {
+   "fieldname": "t_amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Production Cycle",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-11-23 09:05:40.596107",
+ "modified_by": "Administrator",
+ "module": "project_readymix_elassiacon",
+ "name": "Production Cycle",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accmix Admin",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,21 @@
+[
+ {
+  "allow_guest": 0,
+  "api_method": null,
+  "cron_format": null,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Server Script",
+  "doctype_event": "After Insert",
+  "enable_rate_limit": 0,
+  "event_frequency": "All",
+  "modified": "2025-11-25 11:51:41.951084",
+  "module": "project_readymix_elassiacon",
+  "name": "e-Ticket sign-off",
+  "rate_limit_count": 5,
+  "rate_limit_seconds": 86400,
+  "reference_doctype": "Trip Ticket",
+  "script": "# Triggered when e-Ticket is submitted\ndef on_submit(doc):\n    if doc.trip_cycle:  # Only if signed\n        # Fetch items from linked Sales Order\n        so_items = frappe.get_all(\"Sales Order Item\",\n            filters={\"parent\": doc.sales_order},\n            fields=[\"item_code\", \"qty\", \"rate\", \"warehouse\"]\n        )\n        \n        # Create Delivery Note\n        dn = frappe.new_doc(\"Delivery Note\")\n        dn.customer = doc.customer\n        dn.company = frappe.db.get_value(\"Sales Order\", doc.sales_order, \"company\")\n        \n        for item in so_items:\n            dn.append(\"items\", {\n                \"item_code\": item.item_code,\n                \"qty\": item.qty,\n                \"rate\": item.rate,\n                \"warehouse\": item.warehouse\n            })\n        \n        dn.insert(ignore_permissions=True)\n        frappe.db.set_value(\"Trip Ticket\", doc.name, \"delivery_note\", dn.name)\n        frappe.msgprint(f\"Delivery Note {dn.name} created.\")\n        \non_submit(doc)",
+  "script_type": "DocType Event"
+ }
+]

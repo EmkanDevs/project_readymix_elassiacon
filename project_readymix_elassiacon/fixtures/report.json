@@ -1,0 +1,78 @@
+[
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": "{}",
+  "letter_head": null,
+  "modified": "2025-07-07 12:29:25.947402",
+  "module": "project_readymix_elassiacon",
+  "name": "TEST",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Trip Ticket",
+  "reference_report": null,
+  "report_name": "TEST",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "TEST",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "TEST",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Accmix Admin"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2025-07-07 12:48:33.708416",
+  "module": "project_readymix_elassiacon",
+  "name": "Production Cycle Summary",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Trip Cycle",
+  "reference_report": null,
+  "report_name": "Production Cycle Summary",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Production Cycle Summary",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "Production Cycle Summary",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Accmix Admin"
+   }
+  ],
+  "timeout": 0
+ }
+]

@@ -1,0 +1,204 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:TT-{YYYY}-{MM}-{DD}-{#####}",
+ "creation": "2025-05-03 18:41:20.639295",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "trip_ticket_section",
+  "trip_cycle",
+  "sales_order",
+  "customer",
+  "driver",
+  "vehicle",
+  "trip_loading",
+  "status",
+  "column_break_qwbl",
+  "eta_calculation",
+  "planned_route",
+  "delivery_address",
+  "e_signature_tab",
+  "e_signature_section",
+  "customer_signature",
+  "loading_feedback",
+  "delivery_note",
+  "column_break_dgwa",
+  "delivery_time",
+  "driver_feedback",
+  "slump",
+  "batch_plant"
+ ],
+ "fields": [
+  {
+   "fieldname": "trip_ticket_section",
+   "fieldtype": "Section Break",
+   "label": "Trip Ticket"
+  },
+  {
+   "fieldname": "trip_cycle",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Trip Cycle",
+   "options": "Trip Cycle"
+  },
+  {
+   "fieldname": "sales_order",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Sales Order",
+   "link_filters": "[[\"Sales Order\",\"docstatus\",\"=\",\"1\"]]",
+   "options": "Sales Order",
+   "reqd": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Customer",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "driver",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Driver",
+   "link_filters": "[[\"Driver\",\"status\",\"=\",\"Active\"]]",
+   "options": "Driver"
+  },
+  {
+   "fieldname": "vehicle",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Vehicle",
+   "options": "Vehicle"
+  },
+  {
+   "fieldname": "trip_loading",
+   "fieldtype": "Float",
+   "label": "Loading"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Draft\nDispatched\nIn Transit\nDelivered",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_qwbl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "eta_calculation",
+   "fieldtype": "Time",
+   "label": "ETA Calculation"
+  },
+  {
+   "fieldname": "planned_route",
+   "fieldtype": "Geolocation",
+   "label": "GPS coordinates"
+  },
+  {
+   "fieldname": "delivery_address",
+   "fieldtype": "Small Text",
+   "label": "Delivery Address"
+  },
+  {
+   "fieldname": "e_signature_tab",
+   "fieldtype": "Tab Break",
+   "label": "E Signature"
+  },
+  {
+   "fieldname": "e_signature_section",
+   "fieldtype": "Section Break",
+   "label": "E Signature"
+  },
+  {
+   "fieldname": "customer_signature",
+   "fieldtype": "Attach Image",
+   "label": "Customer Signature"
+  },
+  {
+   "fieldname": "loading_feedback",
+   "fieldtype": "Small Text",
+   "label": "Loading Feedback"
+  },
+  {
+   "fieldname": "delivery_note",
+   "fieldtype": "Link",
+   "label": "Delivery Note",
+   "options": "Delivery Note"
+  },
+  {
+   "fieldname": "column_break_dgwa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "delivery_time",
+   "fieldtype": "Time",
+   "label": "Delivery Time"
+  },
+  {
+   "fieldname": "driver_feedback",
+   "fieldtype": "Small Text",
+   "label": "Driver Feedback"
+  },
+  {
+   "fieldname": "slump",
+   "fieldtype": "Data",
+   "label": "Slump"
+  },
+  {
+   "fieldname": "batch_plant",
+   "fieldtype": "Link",
+   "label": "Batch Plant",
+   "options": "Batch Plant"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-23 09:08:46.523170",
+ "modified_by": "Administrator",
+ "module": "project_readymix_elassiacon",
+ "name": "Trip Ticket",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accmix Admin",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
