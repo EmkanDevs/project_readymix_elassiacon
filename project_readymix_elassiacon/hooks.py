@@ -4,14 +4,13 @@ app_publisher = "x"
 app_description = "x"
 app_email = "eng.elgogary@gmail.com"
 app_license = "mit"
-# required_apps = []
+required_apps = ["erpnext"]
 fixtures = [
     
     {"dt": "Custom Field", "filters": [["module", "in", ["project_readymix_elassiacon"]]]},
     {"dt": "Client Script", "filters": [["module", "=", "project_readymix_elassiacon"]]},
     {"dt": "Server Script", "filters": [["module", "=", "project_readymix_elassiacon"]]},
     {"dt": "Print Format", "filters": [["module", "=", "project_readymix_elassiacon"]]},
-    {"dt": "Report", "filters": [["module", "=", "project_readymix_elassiacon"]]},
     {"dt": "Workspace", "filters": [["module", "=", "project_readymix_elassiacon"]]},
 ]
 

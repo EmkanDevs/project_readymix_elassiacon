@@ -1586,7 +1586,7 @@
     "icon": null,
     "kanban_board": null,
     "label": "Production Cycle",
-    "link_to": "Trip Cycle",
+    "link_to": "Production Cycle",
     "parent": "Production & Control",
     "parentfield": "shortcuts",
     "parenttype": "Workspace",

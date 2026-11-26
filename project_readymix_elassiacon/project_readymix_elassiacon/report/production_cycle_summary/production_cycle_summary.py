@@ -66,7 +66,7 @@ def execute(filters=None):
             tc.item_code,
             tc.total_quantity,
             tc.qc_lab
-        FROM `tabTrip Cycle` tc
+        FROM `tabProduction Cycle` tc
         LEFT JOIN `tabCustomer` c ON c.name = tc.customer
         {where_clause}
         ORDER BY tc.delivery_date DESC
