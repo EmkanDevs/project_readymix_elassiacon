@@ -1013,7 +1013,8 @@
     "url": null
    }
   ],
-  "title": "Lead to Cash"
+  "title": "Lead to Cash",
+  "type": "Workspace"
  },
  {
   "charts": [],
@@ -1750,7 +1751,8 @@
     "url": null
    }
   ],
-  "title": "Production & Control"
+  "title": "Production & Control",
+  "type": "Workspace"
  },
  {
   "charts": [
@@ -3221,7 +3223,8 @@
     "url": null
    }
   ],
-  "title": "Plant Batching & Inventory"
+  "title": "Plant Batching & Inventory",
+  "type": "Workspace"
  },
  {
   "charts": [],
@@ -3354,7 +3357,8 @@
     "url": null
    }
   ],
-  "title": "Accurate Mix"
+  "title": "Accurate Mix",
+  "type": "Workspace"
  },
  {
   "charts": [],
@@ -3697,6 +3701,7 @@
     "url": null
    }
   ],
-  "title": "Fleet & Delivery Tracking"
+  "title": "Fleet & Delivery Tracking",
+  "type": "Workspace"
  }
 ]
